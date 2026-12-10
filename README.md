@@ -2,7 +2,7 @@
 
 Cascaded PID flight controller for a fixed wing UAV that holds altitude and roll attitude, tested in a nonlinear simulation with actuator saturation, actuator lag, sensor noise and gusts.
 
-**Result: 13/13 specs pass.** Full report in [`report/report.pdf`](report/report.pdf).
+**Result: 13/13 specs pass.** Full report in Report.zip >> Report.pdf
 
 ![Altitude step](plots/altStep.png)
 
