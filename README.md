@@ -69,9 +69,12 @@ thrust,torque=ctrl.update(meas,ref,0.005)#N, Nm
 
 ```
 python -m venv venv
-venv\Scripts\activate          (Windows)
-source venv/bin/activate       (Linux/Mac)
+venv\Scripts\activate
 pip install -r requirements.txt
+```
+or for Lunix/Mac
+```
+source venv/bin/activate
 ```
 
 **Step 2:** run all 4 scenarios and print every metric against its spec
@@ -124,7 +127,7 @@ The full table, including command noise and saturation time, is in `results_v2.t
 | | |
 |---|---|
 | ![Roll step](plots/rollStep.png) | ![Roll gust](plots/rollGust.png) |
-| ![Altitude gust](plots/altGust.png) | ![Bode](plots/bode.png) |
+| ![Altitude gust](plots/altGust.png) | ![Bode](Bode.png) |
 
 ## Conclusion
 
